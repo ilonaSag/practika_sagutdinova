@@ -1,0 +1,114 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.header{
+    background: url(../img/header_back.png);
+    object-fit: cover;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    padding: 0 100px;
+    box-sizing: border-box;
+}
+.header_top{
+    display: flex;
+    justify-content: space-between;
+}
+.link a{
+    text-decoration: none;
+    font-size: 16px;
+    padding: 12px 12px;
+    border-radius: 100px;
+}
+.link a:hover{
+    background-color: rgb(0, 0, 0);
+    border-radius: 100px;
+}
+.header_content{
+    margin-top: 150px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.header_title{
+    font-size: 48px;
+    margin-bottom: 60px;
+}
+.header_subtitle{
+    text-align: center;
+    margin-bottom: 45px;
+    width: 90%;
+}
+.header_button{
+    font-size: 20px;
+    border-radius: 100px;
+    width: 300px;
+    padding: 10px 0;
+    background-color: rgb(253, 222, 98);
+    margin-bottom: 200px;
+}
+.footer{
+    background: #353535;
+    padding: 70px;
+}
+.footer_top{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+    height: 69px;
+}
+.footer_title{
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+.footer_form{
+    height: 100%;
+}
+.footer_link{
+    text-decoration: none;
+}
+.footer_input{
+    background: #353535;
+    border: 1px solid #fff;
+    border-radius: 15px;
+    height: 100%;
+    width: 250px;
+    padding-left: 10px;
+    margin-right: 20px;
+    font-size: 16px;
+}
+.footer__top-input::placeholder{
+    color: #fff;
+}
+.footer_button{
+    font-size: 16px;
+    color: black;
+    border-radius: 15px;
+    background: rgb(253, 222, 98);
+    height: 100%;
+    text-align: center;
+    padding: 0 40px;
+}
+.footer_bottom{
+    display: flex;
+    justify-content: space-between;
+}
+.footer_title1{
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+.footer_item{
+    margin-bottom: 18px;
+    
+}
+.footer_icons{
+    display: flex;
+list-style: none;
+}
+.footer_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
